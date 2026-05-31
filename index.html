@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sabores del Salvador — Descubre la auténtica gastronomía salvadoreña: pupusas, platos típicos e ingredientes con historia. Reserva tu mesa hoy.">
+  <meta name="author" content="Sabores del Salvador">
+  <meta name="keywords" content="gastronomía, El Salvador, pupusas, comida típica, restaurante salvadoreño">
+  <meta property="og:title" content="Sabores del Salvador">
+  <meta property="og:description" content="La auténtica cocina salvadoreña en un solo lugar.">
+  <title>Sabores del Salvador — Gastronomía Auténtica</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#inicio" class="nav-logo">
+        <span class="logo-icon">✦</span>
+        Sabores<em>SV</em>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#inicio" class="nav-link">Inicio</a></li>
+        <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
+        <li><a href="#servicios" class="nav-link">Menú</a></li>
+        <li><a href="#reserva" class="nav-link nav-cta">Reservar Mesa</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section id="inicio" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-label">Gastronomía Auténtica · El Salvador</p>
+      <h1>El sabor que<br><em>cuenta nuestra historia</em></h1>
+      <p class="hero-sub">Desde las pupusas de maíz hasta los tamales de elote — cada plato es una tradición viva que conecta generaciones.</p>
+      <div class="hero-btns">
+        <a href="#servicios" class="btn-main">Ver el Menú</a>
+        <a href="#reserva" class="btn-ghost">Reservar Mesa →</a>
+      </div>
+    </div>
+    <div class="hero-badge">
+      <span id="hora-actual"></span>
+      <small>Horario local · San Salvador</small>
+    </div>
+  </section>
+
+  <!-- ===== NOSOTROS ===== -->
+  <section id="nosotros" class="nosotros">
+    <div class="container">
+      <div class="nosotros-grid">
+        <div class="nosotros-visual">
+          <div class="visual-card vc1">
+            <span class="vc-num">1987</span>
+            <span class="vc-label">Fundado</span>
+          </div>
+          <div class="visual-card vc2">
+            <span class="vc-num">+120</span>
+            <span class="vc-label">Recetas tradicionales</span>
+          </div>
+          <div class="visual-card vc3">
+            <span class="vc-num">100%</span>
+            <span class="vc-label">Ingredientes locales</span>
+          </div>
+          <div class="visual-center">
+            <span>🌽</span>
+          </div>
+        </div>
+        <div class="nosotros-text">
+          <span class="seccion-tag">Nuestra Historia</span>
+          <h2>Tres generaciones cocinando con alma</h2>
+          <p>Sabores del Salvador nació en 1987 en el corazón de Santa Ana, cuando la abuela Rosa comenzó a vender pupusas en el mercado local con una receta que heredó de su madre. Hoy, su nieta María dirige la cocina con el mismo amor y los mismos ingredientes que cosechamos directamente de agricultores salvadoreños.</p>
+          <p>Cada plato que servimos lleva consigo la historia de un pueblo que aprendió a encontrar alegría y comunidad alrededor de la mesa, incluso en los momentos más difíciles.</p>
+          <div class="nosotros-valores">
+            <div class="valor">
+              <span>🌱</span>
+              <strong>Ingredientes locales</strong>
+              <p>Trabajamos con más de 15 productores de las zonas de Sonsonate, La Libertad y Santa Ana.</p>
+            </div>
+            <div class="valor">
+              <span>👩‍🍳</span>
+              <strong>Recetas auténticas</strong>
+              <p>Ningún proceso industrial. Todo se prepara a mano con técnicas transmitidas de generación en generación.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICIOS / MENÚ ===== -->
+  <section id="servicios" class="servicios">
+    <div class="container">
+      <span class="seccion-tag light">Nuestro Menú</span>
+      <h2>Platos que enamoran</h2>
+      <p class="seccion-intro">Cada semana renovamos parte del menú con productos de temporada, pero estos clásicos nunca faltan.</p>
+
+      <div class="menu-filtros" id="filtros">
+        <button class="filtro activo" data-cat="todos">Todos</button>
+        <button class="filtro" data-cat="pupusas">Pupusas</button>
+        <button class="filtro" data-cat="sopas">Sopas</button>
+        <button class="filtro" data-cat="postres">Postres</button>
+        <button class="filtro" data-cat="bebidas">Bebidas</button>
+      </div>
+
+      <div class="menu-grid" id="menu-grid">
+
+        <article class="menu-card" data-cat="pupusas">
+          <div class="card-emoji">🫓</div>
+          <div class="card-body">
+            <div class="card-header">
+              <h3>Pupusa de Loroco y Queso</h3>
+              <span class="precio">$1.50</span>
+            </div>
+            <p>La combinación clásica e inigualable. Masa de maíz rellena de loroco fresco y queso artesanal de Sonsonate, acompañada de curtido y salsa roja.</p>
+            <span class="tag-plato">Pupusas</span>
+          </div>
+        </article>
+
+        <article class="menu-card" data-cat="pupusas">
+          <div class="card-emoji">🫓</div>
+          <div class="card-body">
+            <div class="card-header">
+              <h3>Pupusa de Chicharrón</h3>
+              <span class="precio">$1.75</span>
+            </div>
+            <p>Carne de cerdo molida y cocida lentamente con especias, envuelta en nuestra masa especial. La favorita de los salvadoreños que crecieron en el campo.</p>
+            <span class="tag-plato">Pupusas</span>
+          </div>
+        </article>
+
+        <article class="menu-card" data-cat="sopas">
+          <div class="card-emoji">🍲</div>
+          <div class="card-body">
+            <div class="card-header">
+              <h3>Sopa de Pata</h3>
+              <span class="precio">$6.50</span>
+            </div>
+            <p>Caldo tradicional salvadoreño con pata de res, verduras frescas, elote y yuca. Se sirve con tortillas recién hechas a mano.</p>
+            <span class="tag-plato">Sopas</span>
+          </div>
+        </article>
+
+        <article class="menu-card" data-cat="sopas">
+          <div class="card-emoji">🍜</div>
+          <div class="card-body">
+            <div class="card-header">
+              <h3>Sopa de Gallina India</h3>
+              <span class="precio">$7.00</span>
+            </div>
+            <p>Gallina de patio criada localmente, cocinada durante 3 horas con hierbas aromáticas del huerto. El remedio favorito de las abuelas salvadoreñas.</p>
+            <span class="tag-plato">Sopas</span>
+          </div>
+        </article>
+
+        <article class="menu-card" data-cat="postres">
+          <div class="card-emoji">🍮</div>
+          <div class="card-body">
+            <div class="card-header">
+              <h3>Quesadilla Salvadoreña</h3>
+              <span class="precio">$2.00</span>
+            </div>
+            <p>No es una tortilla — es un bizcocho esponjoso de queso duro, crema y semillas de ajonjolí horneado al estilo de Santa Ana. Dulce y salado a la vez.</p>
+            <span class="tag-plato">Postres</span>
+          </div>
+        </article>
+
+        <article class="menu-card" data-cat="postres">
+          <div class="card-emoji">🌽</div>
+          <div class="card-body">
+            <div class="card-header">
+              <h3>Tamales de Elote</h3>
+              <span class="precio">$1.25</span>
+            </div>
+            <p>Maíz tierno molido y mezclado con crema, envuelto en tusa y cocido al vapor. Una delicia dulce que se sirve en desayunos y celebraciones.</p>
+            <span class="tag-plato">Postres</span>
+          </div>
+        </article>
+
+        <article class="menu-card" data-cat="bebidas">
+          <div class="card-emoji">🥤</div>
+          <div class="card-body">
+            <div class="card-header">
+              <h3>Horchata de Morro</h3>
+              <span class="precio">$1.50</span>
+            </div>
+            <p>Bebida tradicional preparada con semillas de morro, cacao, miel de abeja y especias molidas en piedra. Refrescante y única en el mundo.</p>
+            <span class="tag-plato">Bebidas</span>
+          </div>
+        </article>
+
+        <article class="menu-card" data-cat="bebidas">
+          <div class="card-emoji">☕</div>
+          <div class="card-body">
+            <div class="card-header">
+              <h3>Café de Palo</h3>
+              <span class="precio">$1.00</span>
+            </div>
+            <p>Café salvadoreño 100% de origen, cultivado en las laderas del volcán Santa Ana a 1,800 metros de altura. Tostado artesanalmente cada semana.</p>
+            <span class="tag-plato">Bebidas</span>
+          </div>
+        </article>
+
+      </div>
+
+      <div id="sin-resultados" class="sin-resultados" style="display:none">
+        <p>No hay platos en esta categoría por el momento.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== FORMULARIO DE RESERVA ===== -->
+  <section id="reserva" class="reserva">
+    <div class="container">
+      <div class="reserva-wrapper">
+        <div class="reserva-info">
+          <span class="seccion-tag">Reservaciones</span>
+          <h2>Reserva tu mesa</h2>
+          <p>Garantiza tu lugar en nuestra cocina. Aceptamos grupos desde 2 hasta 30 personas. Para eventos especiales contáctanos directamente.</p>
+          <ul class="reserva-datos">
+            <li>📍 Calle Arce #45, Santa Tecla, La Libertad</li>
+            <li>📞 +503 2222-3344</li>
+            <li>🕐 Lun–Vie: 7:00 AM – 9:00 PM</li>
+            <li>🕐 Sáb–Dom: 7:00 AM – 10:00 PM</li>
+            <li>📧 reservas@saboresdelsalvador.sv</li>
+          </ul>
+        </div>
+
+        <form class="reserva-form" id="reserva-form" novalidate>
+          <div id="form-mensaje" class="form-mensaje" role="alert" aria-live="polite"></div>
+
+          <div class="form-fila">
+            <div class="form-grupo">
+              <label for="nombre">Nombre completo <span class="req">*</span></label>
+              <input type="text" id="nombre" name="nombre" placeholder="Ej: Ana García" autocomplete="name" minlength="2" maxlength="80">
+              <span class="error-msg" id="error-nombre"></span>
+            </div>
+            <div class="form-grupo">
+              <label for="email">Correo electrónico <span class="req">*</span></label>
+              <input type="email" id="email" name="email" placeholder="ana@correo.com" autocomplete="email">
+              <span class="error-msg" id="error-email"></span>
+            </div>
+          </div>
+
+          <div class="form-fila">
+            <div class="form-grupo">
+              <label for="telefono">Teléfono <span class="req">*</span></label>
+              <input type="tel" id="telefono" name="telefono" placeholder="+503 7000-0000" autocomplete="tel">
+              <span class="error-msg" id="error-telefono"></span>
+            </div>
+            <div class="form-grupo">
+              <label for="personas">Número de personas <span class="req">*</span></label>
+              <select id="personas" name="personas">
+                <option value="">— Selecciona —</option>
+                <option value="1-2">1 – 2 personas</option>
+                <option value="3-5">3 – 5 personas</option>
+                <option value="6-10">6 – 10 personas</option>
+                <option value="11-20">11 – 20 personas</option>
+                <option value="21+">Más de 20</option>
+              </select>
+              <span class="error-msg" id="error-personas"></span>
+            </div>
+          </div>
+
+          <div class="form-fila">
+            <div class="form-grupo">
+              <label for="fecha">Fecha de reserva <span class="req">*</span></label>
+              <input type="date" id="fecha" name="fecha">
+              <span class="error-msg" id="error-fecha"></span>
+            </div>
+            <div class="form-grupo">
+              <label for="hora">Hora preferida <span class="req">*</span></label>
+              <select id="hora" name="hora">
+                <option value="">— Selecciona —</option>
+                <option value="07:00">7:00 AM</option>
+                <option value="08:00">8:00 AM</option>
+                <option value="09:00">9:00 AM</option>
+                <option value="12:00">12:00 PM</option>
+                <option value="13:00">1:00 PM</option>
+                <option value="14:00">2:00 PM</option>
+                <option value="18:00">6:00 PM</option>
+                <option value="19:00">7:00 PM</option>
+                <option value="20:00">8:00 PM</option>
+              </select>
+              <span class="error-msg" id="error-hora"></span>
+            </div>
+          </div>
+
+          <div class="form-grupo">
+            <label for="mensaje">Mensaje o solicitud especial</label>
+            <textarea id="mensaje" name="mensaje" placeholder="Alergias, cumpleaños, decoración especial..." rows="3" maxlength="300"></textarea>
+            <small class="char-count" id="char-count">0 / 300 caracteres</small>
+          </div>
+
+          <div class="form-grupo form-check">
+            <label class="check-label">
+              <input type="checkbox" id="terminos" name="terminos">
+              Acepto los <a href="#">términos y condiciones</a> y la política de privacidad de Sabores del Salvador.
+            </label>
+            <span class="error-msg" id="error-terminos"></span>
+          </div>
+
+          <button type="submit" class="btn-submit" id="btn-submit">
+            <span id="btn-texto">Confirmar Reserva</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer id="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="nav-logo" style="font-size:1.4rem">
+          <span class="logo-icon">✦</span> Sabores<em>SV</em>
+        </div>
+        <p>Gastronomía auténtica salvadoreña desde 1987. Tres generaciones preservando el sabor y la tradición de nuestra tierra.</p>
+        <div class="redes">
+          <a href="#" aria-label="Facebook">📘</a>
+          <a href="#" aria-label="Instagram">📸</a>
+          <a href="#" aria-label="WhatsApp">💬</a>
+          <a href="#" aria-label="TikTok">🎵</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Navegación</h4>
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#servicios">Menú</a></li>
+          <li><a href="#reserva">Reservar</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Menú destacado</h4>
+        <ul>
+          <li>Pupusas de Loroco</li>
+          <li>Sopa de Gallina India</li>
+          <li>Quesadilla Salvadoreña</li>
+          <li>Horchata de Morro</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <ul>
+          <li>📍 Calle Arce #45, Santa Tecla</li>
+          <li>📞 +503 2222-3344</li>
+          <li>📧 info@saboressv.sv</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="anio"></span> Sabores del Salvador · Todos los derechos reservados · Diseño Web — Bootcamp Kodigo 2025</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
